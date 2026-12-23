@@ -63,8 +63,9 @@ description: 口播精剪包装。用户给口播素材或稿子，说精剪包�
 
 ## 音效与音量平衡（2026-12-20 两轮实测定版）
 
-音效包在 `sfx/`，48kHz 立体声 WAV，共 13 个：6 个自合成无版权 +
-7 个 Freesound 下载 CC0（可商用可再分发，来源与许可见 `sfx/SOURCES.md`）。
+音效包在 `sfx/`，48kHz 立体声 WAV，共 27 个：6 个自合成无版权 +
+21 个 Freesound 下载 CC0（可商用可再分发，来源与许可见 `sfx/SOURCES.md`；
+2026-12-23 按快手「最全音效合集第1弹」补 14 个同类 CC0，非剪映原素材）。
 对应关系定死：
 
 | 音效 | 对应特效 | 用法 | 来源 |
@@ -82,8 +83,22 @@ description: 口播精剪包装。用户给口播素材或稿子，说精剪包�
 | paper | 撕纸换页 | 撕开帧响 | Freesound CC0 |
 | bell | 结尾方法卡收尾 | 卡片落位后响一次 | Freesound CC0 |
 | whoosh2 | 转场面板滑入 | whoosh 变体，大转场用 | Freesound CC0 |
+| opening_dong | 开场大字 / 综艺开头 | 空旷咚声，开场或大转折才响 | Freesound CC0 |
+| water_drop | 开场 / 安静点题 | 一滴水声，轻点题用 | Freesound CC0 |
+| eerie_drip | 悬疑氛围开场 | 诡异滴水，悬疑段落用 | Freesound CC0 |
+| suspense_knock | 悬疑轻敲 | 揭晓前吊胃口，克制用 | Freesound CC0 |
+| double_thump | 开场 / 章节重音 | 双重低频，比 thump 更重 | Freesound CC0 |
+| grab | 转场抢入 | 元素抢入帧响，0.30s | Freesound CC0 |
+| lid_pop | 字幕 / 元素弹出 | 开盖弹出感 | Freesound CC0 |
+| cartoon_bounce | 字幕 / 卡通元素弹出 | 弹跳落位 | Freesound CC0 |
+| stapler | 字幕弹出 / 钉住结论 | 订书机钉住感 | Freesound CC0 |
+| page_turn | 画面切换 / 翻页 | 翻页帧响 | Freesound CC0 |
+| spacebar | 画面切换 / 键盘操作 | 空格键声 | Freesound CC0 |
+| switch_toggle | 画面切换 / 开关切换 | UI 开关声，0.21s | Freesound CC0 |
+| mouse_click | 鼠标点击（真实感） | 比 click 更实，UI 演示用 | Freesound CC0 |
+| chat_switch | 聊天 / 消息切换 | 消息弹出声 | Freesound CC0 |
 
-注：7 个 CC0 为 Freesound HQ 预览 MP3 转 WAV（非原始无损），口播配声够用；
+注：21 个 CC0 为 Freesound HQ 预览 MP3 转 WAV（非原始无损），口播配声够用；
 count/typewriter 为单声循环拼接串，听感机械时换长素材。
 
 **ding 规则（2026-12-20 用户听后定版）**：ding 不随每句字幕高亮全量响。
